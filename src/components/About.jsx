@@ -43,14 +43,14 @@ export const About = () => {
             <CornerOrnament aria-hidden="true">+</CornerOrnament>
             <CornerOrnament $right aria-hidden="true">+</CornerOrnament>
             <Link
-              href="https://too.fm/7he-cr3w-vol1"
+              href="https://ffm.to/nuep348"
               target="_blank"
               rel="noreferrer"
             >
               <ImageContainer>
                 <CoverImage
-                  src="https://i1.sndcdn.com/artworks-k2jM8daAIrYwRizw-NJQWfQ-t500x500.jpg"
-                  alt="Guerrilla - Midnight Bazaar"
+                  src="https://i1.sndcdn.com/artworks-y15w8g8cveqqx39X-SpDhZA-t500x500.jpg"
+                  alt="Guerrilla, KTRINA & Geronimo - Jalwa"
                 />
                 <PlayOverlay>
                   <PlayIcon>
@@ -59,20 +59,20 @@ export const About = () => {
                 </PlayOverlay>
               </ImageContainer>
               <Meta>
-                <SongName>Guerrilla - Midnight Bazaar</SongName>
-                <DateLine>26 Jun 2026</DateLine>
+                <SongName>Guerrilla, KTRINA & Geronimo - Jalwa</SongName>
+                <DateLine>24 Jul 2026</DateLine>
               </Meta>
             </Link>
             <PlayerWrapper>
               <iframe
-                title="Guerrilla - Midnight Bazaar"
-                src="https://open.spotify.com/embed/track/3bkSivrsibNBFIhQPd8hpS?utm_source=generator"
-                width="100%"
-                height="158"
-                frameBorder="0"
-                allowtransparency="true"
-                allow="encrypted-media"
-              />
+              title="Guerrilla, KTRINA & Geronimo - Jalwa"
+              src="https://open.spotify.com/embed/track/3fxBw7lpWD0GKp47Cnj4TT?utm_source=generator"
+              width="100%"
+              height="158"
+              frameBorder="0"
+              allowtransparency="true"
+              allow="encrypted-media"
+            />
             </PlayerWrapper>
           </Song>
         </Wrapper>
