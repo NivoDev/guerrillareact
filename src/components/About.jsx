@@ -38,10 +38,35 @@ export const About = () => {
           </svg>
         </SectionDivider>
 
+        <VideoSection>
+          <SectionHeading>Our Latest Set</SectionHeading>
+          <VideoFrame>
+            <iframe
+              title="Psychedelic Radio Show 41 - Guerrilla"
+              src="https://www.youtube.com/embed/I-eIYn-MEYo"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </VideoFrame>
+          <SongName>Psychedelic Radio Show 41 - Guerrilla</SongName>
+        </VideoSection>
+
+        <SectionDivider aria-hidden="true">
+          <svg viewBox="0 0 320 16" xmlns="http://www.w3.org/2000/svg">
+            <line x1="6" y1="8" x2="140" y2="8" stroke="currentColor" strokeWidth="1" opacity="0.7" />
+            <line x1="180" y1="8" x2="314" y2="8" stroke="currentColor" strokeWidth="1" opacity="0.7" />
+            <path d="M148 8 L160 1 L172 8 L160 15 Z" fill="currentColor" />
+            <circle cx="6" cy="8" r="2" fill="currentColor" />
+            <circle cx="314" cy="8" r="2" fill="currentColor" />
+          </svg>
+        </SectionDivider>
+
         <Wrapper>
           <Song>
             <CornerOrnament aria-hidden="true">+</CornerOrnament>
             <CornerOrnament $right aria-hidden="true">+</CornerOrnament>
+            <SectionHeading>Our Latest Release</SectionHeading>
             <Link
               href="https://distrokid.com/hyperfollow/guerrilla/universal-code"
               target="_blank"
@@ -174,6 +199,79 @@ const Song = styled.div`
       border-color: var(--border-hot);
       box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(167, 139, 250, 0.25) inset;
     }
+  }
+`;
+
+const VideoSection = styled.section`
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.25rem;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, rgba(20, 18, 50, 0.85), rgba(13, 12, 34, 0.92));
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: var(--shadow-warm);
+
+  @media (max-width: 480px) {
+    padding: 1rem;
+  }
+`;
+
+const SectionHeading = styled.h2`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0.25rem 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-align: center;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-shadow: 0 0 18px rgba(167, 139, 250, 0.55), 0 2px 6px rgba(0, 0, 0, 0.6);
+
+  &::before,
+  &::after {
+    content: "";
+    flex: 0 1 56px;
+    height: 2px;
+    background: var(--saffron);
+    box-shadow: 0 0 10px rgba(167, 139, 250, 0.7);
+  }
+
+  @media (max-width: 480px) {
+    gap: 0.5rem;
+    letter-spacing: 0.08em;
+
+    &::before,
+    &::after {
+      flex-basis: 20px;
+    }
+  }
+`;
+
+const VideoFrame = styled.div`
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(167, 139, 250, 0.18);
+  border-radius: 2px;
+  overflow: hidden;
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
   }
 `;
 
