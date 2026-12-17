@@ -26,7 +26,7 @@ const RightNav = ({ open, toggle }) => {
         Sample packs
       </ExternalNavLink>
       <NavLink to="/contact" $isActive={location.pathname === '/contact'} onClick={toggle}>
-        Contact
+        Booking
       </NavLink>
     </Ul>
   )

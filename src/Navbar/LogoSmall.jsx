@@ -20,10 +20,10 @@ const Wrap = styled.div`
 
 const Img = styled.img`
     display: block;
-    width: 96px;
-    height: 96px;
+    width: 132px;
+    height: 132px;
     object-fit: contain;
-    margin: -14px 0;
+    margin: -28px 0;
     filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.35)) sepia(0.25) hue-rotate(-12deg) saturate(1.05);
     transition: filter 0.35s ease, transform 0.35s ease;
     animation: fadeIn 1.5s ease forwards;

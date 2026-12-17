@@ -6,6 +6,7 @@ import { Contact } from "./components/Contact";
 import { MixMasterServices } from "./components/MixMasterServices";
 import { Navigator } from "./Navbar/Nav";
 import { Footer } from "./components/Footer";
+import { ScrollToTop } from "./components/ScrollToTop";
 import Loader from "./components/Loader.js";
 import { Helmet, HelmetProvider } from "react-helmet-async";
 
@@ -41,6 +42,7 @@ function App() {
           <Loader />
         ) : (
           <Router>
+            <ScrollToTop />
             <Navigator />
             <Switch>
               <Route exact path="/">

@@ -100,7 +100,7 @@ export const Contact = () => {
       </Helmet>
       
       <div className="contact-container">
-        <h1>Get in Touch</h1>
+        <h1>Book Guerrilla</h1>
         
         <form id="contact-form" className="contact-form" onSubmit={handleSubmit(onSubmit)}>
           <input type="hidden" name="contact_number" value={contactNumber} />

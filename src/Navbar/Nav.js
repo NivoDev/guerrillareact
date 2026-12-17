@@ -45,7 +45,7 @@ export const Navigator = () => {
                     </NavItem>
                     <NavItem>
                         <NavLink to='/contact' $isActive={location.pathname === '/contact'}>
-                            Contact
+                            Booking
                         </NavLink>
                     </NavItem>
                 </NavLinks>
@@ -101,9 +101,12 @@ const NavContent = styled.div`
 const NavLinks = styled.div`
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    flex: 1;
     gap: 0.25rem;
 
     @media (max-width: 768px) {
+        flex: none;
         position: absolute;
         left: 50%;
         transform: translateX(-50%);
@@ -121,7 +124,7 @@ const NavItem = styled.div`
 const linkBase = css`
     text-decoration: none;
     font-family: var(--font-display);
-    font-size: 0.78rem;
+    font-size: 0.95rem;
     font-weight: 500;
     letter-spacing: 0.22em;
     text-transform: uppercase;
@@ -129,7 +132,7 @@ const linkBase = css`
     transition: color 0.3s ease, text-shadow 0.3s ease;
     position: relative;
     display: block;
-    color: var(--sand-soft);
+    color: var(--bone);
 
     &::after {
         content: '';
@@ -144,7 +147,7 @@ const linkBase = css`
     }
 
     &:hover {
-        color: var(--bone);
+        color: #ffffff;
         text-shadow: 0 0 18px rgba(167, 139, 250, 0.35);
     }
     &:hover::after {
@@ -168,7 +171,7 @@ const LogoLink = styled(Link)`
 
 const NavLink = styled(Link)`
     ${linkBase};
-    color: ${props => props.$isActive ? 'var(--bone)' : 'var(--sand-soft)'};
+    color: ${props => props.$isActive ? '#ffffff' : 'var(--bone)'};
 
     &::after {
         width: ${props => props.$isActive ? '60%' : '0'};

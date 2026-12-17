@@ -1,5 +1,5 @@
 import React from "react";
-import styled from "styled-components";
+import styled, { keyframes } from "styled-components";
 import "../styles/bio.css";
 import Card from "./Card";
 import Logo from "../Navbar/Logo";
@@ -43,15 +43,19 @@ export const About = () => {
             <CornerOrnament aria-hidden="true">+</CornerOrnament>
             <CornerOrnament $right aria-hidden="true">+</CornerOrnament>
             <Link
-              href="https://ffm.to/nuep348"
+              href="https://distrokid.com/hyperfollow/guerrilla/universal-code"
               target="_blank"
               rel="noreferrer"
             >
               <ImageContainer>
                 <CoverImage
-                  src="https://i1.sndcdn.com/artworks-y15w8g8cveqqx39X-SpDhZA-t500x500.jpg"
-                  alt="Guerrilla, KTRINA & Geronimo - Jalwa"
+                  src="https://i1.sndcdn.com/artworks-qQrz6jeOjJlOPA8K-m5tVbw-t1080x1080.jpg"
+                  alt="Guerrilla - Universal Code"
                 />
+                <ComingSoonBadge>
+                  <PulseDot aria-hidden="true" />
+                  Coming Soon
+                </ComingSoonBadge>
                 <PlayOverlay>
                   <PlayIcon>
                     <FaPlay color="var(--bone)" size={22} />
@@ -59,21 +63,11 @@ export const About = () => {
                 </PlayOverlay>
               </ImageContainer>
               <Meta>
-                <SongName>Guerrilla, KTRINA & Geronimo - Jalwa</SongName>
-                <DateLine>24 Jul 2026</DateLine>
+                <SongName>Guerrilla - Universal Code</SongName>
+                <DateLine>Out 1 Jan 2027</DateLine>
+                <PreSave>Pre-save now →</PreSave>
               </Meta>
             </Link>
-            <PlayerWrapper>
-              <iframe
-              title="Guerrilla, KTRINA & Geronimo - Jalwa"
-              src="https://open.spotify.com/embed/track/3fxBw7lpWD0GKp47Cnj4TT?utm_source=generator"
-              width="100%"
-              height="158"
-              frameBorder="0"
-              allowtransparency="true"
-              allow="encrypted-media"
-            />
-            </PlayerWrapper>
           </Song>
         </Wrapper>
 
@@ -290,6 +284,85 @@ const DateLine = styled.p`
   margin: 0;
 `;
 
+const pulse = keyframes`
+  0%   { box-shadow: 0 0 0 0 rgba(167, 139, 250, 0.75); }
+  70%  { box-shadow: 0 0 0 9px rgba(167, 139, 250, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(167, 139, 250, 0); }
+`;
+
+const shimmer = keyframes`
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+`;
+
+const ComingSoonBadge = styled.span`
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 1.6rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background:
+    linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.18) 50%, transparent 70%),
+    rgba(10, 9, 28, 0.72);
+  background-size: 200% 100%, 100% 100%;
+  animation: ${shimmer} 3.5s linear infinite;
+  border: 1px solid rgba(167, 139, 250, 0.6);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 18px rgba(167, 139, 250, 0.35);
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+
+  ${ImageContainer}:hover & {
+    opacity: 0;
+  }
+
+  @media (max-width: 480px) {
+    gap: 0.6rem;
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    padding: 0.6rem 1.1rem;
+  }
+`;
+
+const PulseDot = styled.span`
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--saffron);
+  animation: ${pulse} 1.8s ease-out infinite;
+`;
+
+const PreSave = styled.span`
+  display: inline-block;
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  transition: color 0.3s ease, letter-spacing 0.3s ease;
+
+  ${Link}:hover & {
+    color: #ffffff;
+    letter-spacing: 0.3em;
+  }
+`;
+
+// Spotify player goes back in once Universal Code is out (1 Jan 2027).
+// eslint-disable-next-line no-unused-vars
 const PlayerWrapper = styled.div`
   background: rgba(10, 9, 28, 0.55);
   border: 1px solid var(--border);

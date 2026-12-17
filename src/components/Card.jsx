@@ -184,10 +184,12 @@ const Body = styled.p`
 
 const CallOut = styled.p`
   font-family: var(--font-display);
-  font-size: clamp(0.65rem, 2vw, 0.78rem);
-  letter-spacing: 0.32em;
+  font-size: clamp(0.75rem, 2.2vw, 0.92rem);
+  font-weight: 600;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--ember);
+  color: var(--bone);
+  text-shadow: 0 0 14px rgba(167, 139, 250, 0.4);
   margin: 0.5rem auto 1.5rem;
   text-align: center;
   max-width: 100%;
